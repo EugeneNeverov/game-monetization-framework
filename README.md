@@ -82,3 +82,7 @@ Once lost, it rarely recovers.
 
 Need help applying this to your project?
 Open an issue or contact me directly.
+
+## Support
+
+If this framework is useful to you, you can support my work on [Ko-fi](https://ko-fi.com/yevgeniy).
